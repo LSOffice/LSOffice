@@ -3,18 +3,18 @@ i like building things. see them below! (haskell, kotlin, java, python, type/jav
 <!--START_SECTION:waka-->
 
 ```rust
-From: 18 November 2025 - To: 03 December 2026
+From: 18 November 2025 - To: 04 December 2026
 
-Total Time: 536 hrs 57 mins
+Total Time: 539 hrs 15 mins
 
-TypeScript         172 hrs 35 mins       >>>>>>>>-----------------   30.32 %
-Haskell            78 hrs 12 mins        >>>----------------------   13.74 %
-Kotlin             71 hrs 39 mins        >>>----------------------   12.59 %
-Other              32 hrs 19 mins        >------------------------   05.68 %
-C                  26 hrs 24 mins        >------------------------   04.64 %
-Python             23 hrs 50 mins        >------------------------   04.19 %
-Vue.js             13 hrs 16 mins        >------------------------   02.33 %
-JavaScript         9 hrs 42 mins         -------------------------   01.71 %
+TypeScript         173 hrs 36 mins       >>>>>>>>-----------------   30.35 %
+Haskell            78 hrs 12 mins        >>>----------------------   13.67 %
+Kotlin             71 hrs 39 mins        >>>----------------------   12.53 %
+Other              32 hrs 46 mins        >------------------------   05.73 %
+C                  27 hrs 5 mins         >------------------------   04.74 %
+Python             23 hrs 50 mins        >------------------------   04.17 %
+Vue.js             13 hrs 16 mins        >------------------------   02.32 %
+JavaScript         9 hrs 46 mins         -------------------------   01.71 %
 ```
 
 <!--END_SECTION:waka-->

@@ -3,7 +3,7 @@ i like building things. see them below! (haskell, kotlin, java, python, type/jav
 <!--START_SECTION:waka-->
 
 ```rust
-From: 18 November 2025 - To: 24 December 2026
+From: 18 November 2025 - To: 25 December 2026
 
 Total Time: 549 hrs 8 mins
 
